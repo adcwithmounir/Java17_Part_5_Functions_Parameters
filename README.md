@@ -44,7 +44,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 5 | `Part_5_5_Functions_Parameters` | **Sharing one value across every object** | `static` fields and methods, the class name and the `null` reference trap, why static code needs a reference to use an instance member, constants with `static final`, static initializers, `import static` | ✅ |
 | 6 | `Part_5_6_Functions_Parameters` | **What your method really receives** | Pass by value: copies of values and copies of references, assigning a parameter vs changing the object, why a swap method swaps nothing, returned values kept or ignored, autoboxing and unboxing, the `null` trap, widen or box but never both | ✅ |
 | 7 | `Part_5_7_Functions_Parameters` | **One name, several methods** | Overloading: same name, different parameter types, number or order, why a return type or `static` is not enough, the most specific object type, wider before boxed, arrays vs varargs, the four levels Java follows | ✅ |
-| 8 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
+| 8 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | ✅ |
 
 > ✅ Available · 🔜 Coming soon — the repo is updated as new videos are released.
 
@@ -117,7 +117,7 @@ This repository is **Part 5** of a complete Java SE 17 course. Each part has its
 | 2 | [Expressions & Computations](https://github.com/adcwithmounir/Java17_Part_2_Expressions_Computations) | ✅ |
 | 3 | [Control Flow & Conditionals](https://github.com/adcwithmounir/Java17_Part_3_Control_Flow_Conditionals) | ✅ |
 | 4 | [Essential Java Libraries](https://github.com/adcwithmounir/Java17_Part_4_Essential_Java_Libraries) | ✅ |
-| 5 | [Functions & Parameters](https://github.com/adcwithmounir/Java17_Part_5_Functions_Parameters) | 🚧 |
+| 5 | [Functions & Parameters](https://github.com/adcwithmounir/Java17_Part_5_Functions_Parameters) | ✅ |
 | 6 | [Object-Oriented Basics](https://github.com/adcwithmounir/Java17_Part_6_Object_Oriented_Basics) | ✅ |
 | 7 | [Interfaces & Abstract Types](https://github.com/adcwithmounir/Java17_Part_7_Interfaces_Abstract_Types) | ✅ |
 | 8 | [Functional Programming](https://github.com/adcwithmounir/Java17_Part_8_Functional_Programming) | ✅ |
