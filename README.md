@@ -43,7 +43,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 4 | `Part_5_4_Functions_Parameters` | **Locking and sharing your class members** | `private`, package access, `protected` and `public`, why the reference type decides whether a `protected` call compiles, when a class must be `public`, reading the access table | ✅ |
 | 5 | `Part_5_5_Functions_Parameters` | **Sharing one value across every object** | `static` fields and methods, the class name and the `null` reference trap, why static code needs a reference to use an instance member, constants with `static final`, static initializers, `import static` | ✅ |
 | 6 | `Part_5_6_Functions_Parameters` | **What your method really receives** | Pass by value: copies of values and copies of references, assigning a parameter vs changing the object, why a swap method swaps nothing, returned values kept or ignored, autoboxing and unboxing, the `null` trap, widen or box but never both | ✅ |
-| 7 | `Part_5_7_Functions_Parameters` | **Method overloading** | Coming soon | 🔜 |
+| 7 | `Part_5_7_Functions_Parameters` | **One name, several methods** | Overloading: same name, different parameter types, number or order, why a return type or `static` is not enough, the most specific object type, wider before boxed, arrays vs varargs, the four levels Java follows | ✅ |
 | 8 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
 
 > ✅ Available · 🔜 Coming soon — the repo is updated as new videos are released.
